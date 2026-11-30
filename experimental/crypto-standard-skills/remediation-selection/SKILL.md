@@ -39,8 +39,8 @@ Standard wins; note the mismatch.
 ## Prerequisite: a scan report
 
 Required input: a `crypto-allowlist-scan` report, or equivalent finding rows
-(identifier, use, surface, verdict; ideally `pq_capable_ok`, HNDL, PSS ID,
-location).
+(identifier, use, surface, verdict; include `pq_capable_ok`, HNDL, PSS ID,
+and location when the report provides them).
 
 1. Scan report or structured Needs Review rows provided → proceed.
 2. No report, but a codebase or path is in scope → run `crypto-allowlist-scan`

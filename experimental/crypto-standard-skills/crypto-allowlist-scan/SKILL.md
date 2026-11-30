@@ -171,8 +171,8 @@ Verification-policy detail (OR vs AND, fail-open) is a guidelines finding
 ## PQ maturity (per observed surface)
 
 Informal program labels inferred from this scan. Build the table only from
-surfaces that appear in evidence; omit unobserved surfaces and add the
-standard note that others may exist.
+surfaces that appear in evidence; omit unobserved surfaces and include the
+note "Only surfaces observed in this scan. Other surfaces may exist."
 
 | Level | Evidence |
 |-------|----------|
