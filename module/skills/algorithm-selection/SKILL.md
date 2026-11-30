@@ -13,6 +13,12 @@ subcategory: "crypto"
 
 # Cryptographic Algorithm Selection and Post-Quantum Readiness
 
+> **Note:** For Red Hat Cryptography Standard (PSS.PQC) allowlist conformance,
+> use `crypto-allowlist-scan` in `experimental/crypto-standard-skills/`. Some
+> algorithm recommendations in this skill differ from the Cryptography Standard
+> allowlist (e.g. SHA-256, ChaCha20-Poly1305, AES-128, sntrup761x25519) — see
+> `crypto-allowlist-scan` for the normative allowlist.
+
 Reference for which cryptographic algorithms to use, which to avoid, and how to prepare for post-quantum cryptography.
 
 ## Banned (Insecure) Algorithms
