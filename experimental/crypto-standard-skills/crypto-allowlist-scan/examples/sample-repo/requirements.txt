@@ -1,0 +1,3 @@
+cryptography>=43
+PyJWT>=2.9
+liboqs-python==0.9.0

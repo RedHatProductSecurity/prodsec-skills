@@ -1,0 +1,2 @@
+KexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512@openssh.com,curve25519-sha256
+HostKeyAlgorithms ssh-ed25519,rsa-sha2-512
